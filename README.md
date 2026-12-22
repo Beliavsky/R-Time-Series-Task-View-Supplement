@@ -336,6 +336,8 @@ R time series packages not included in [CRAN Task View: Time Series Analysis](ht
 
 [longmemo](https://cran.r-project.org/web/packages/longmemo/index.html): Statistics for Long-Memory Processes (Book Jan Beran), and Related Functionality
 
+[LPStimeSeries](https://cran.r-project.org/web/packages/LPStimeSeries/index.html): Learned Pattern Similarity and Representation for Time Series
+
 [mantis](https://cran.r-project.org/web/packages/mantis/index.html): Multiple Time Series Scanner
 
 [midasr](https://cran.r-project.org/web/packages/midasr/index.html): Mixed Data Sampling Regression
