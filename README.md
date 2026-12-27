@@ -214,6 +214,8 @@ R time series packages not included in [CRAN Task View: Time Series Analysis](ht
 
 [EstemPMM](https://cran.r-project.org/web/packages/EstemPMM/index.html): Polynomial Maximization Method for Non-Gaussian Regression
 
+[etvar](https://cran.r-project.org/web/packages/etvar/index.html): Event-Targeted Vector Autoregression
+
 [EvalEst](https://cran.r-project.org/web/packages/EvalEst/index.html): Dynamic Systems Estimation - Extensions
 
 [EVI](https://cran.r-project.org/web/packages/EVI/index.html): Epidemic Volatility Index as an Early-Warning Tool
