@@ -678,6 +678,8 @@ R time series packages not included in [CRAN Task View: Time Series Analysis](ht
 
 [tsdataleaks](https://cran.r-project.org/web/packages/tsdataleaks/index.html): Exploit Data Leakages in Time Series Forecasting Competitions
 
+[tsengine](https://cran.r-project.org/web/packages/tsengine/index.html): Transfer Function and Box-Jenkins Time Series Modeling
+
 [tsforecast](https://cran.r-project.org/web/packages/tsforecast/index.html): Time Series Forecasting Functions
 
 [tsmarch](https://cran.r-project.org/web/packages/tsmarch/index.html): Multivariate ARCH Models
